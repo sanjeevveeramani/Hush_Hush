@@ -1,0 +1,9 @@
+
+FROM python:3.9-slim
+
+RUN useradd -ms /bin/bash sandboxuser
+
+WORKDIR /app
+
+USER sandboxuser
+

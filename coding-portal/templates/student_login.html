@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Login</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f6f9; height: 100vh; margin: 0;
+               display: flex; justify-content: center; align-items: center; }
+        .container { background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+                     text-align: center; width: 400px; }
+        h2 { margin-bottom: 20px; color: #333; }
+        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 6px; }
+        button { background: #007bff; color: white; padding: 12px; border: none; border-radius: 6px; cursor: pointer; width: 100%; }
+        button:hover { background: #0056b3; }
+        .back-link { display: inline-block; margin-top: 15px; color: #007bff; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+        .alert { margin-top: 15px; padding: 10px; border-radius: 6px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>🎓 Student Login</h2>
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            {% for category, message in messages %}
+              <div class="alert {{ 'alert-danger' if category == 'error' else 'alert-success' }}">{{ message }}</div>
+            {% endfor %}
+          {% endif %}
+        {% endwith %}
+        <form method="POST">
+            <input type="password" name="exam_password" placeholder="Enter Exam Password" required>
+            <button type="submit">Login</button>
+        </form>
+        <a href="{{ url_for('home') }}" class="back-link">⬅ Back to Home</a>
+    </div>
+</body>
+</html>
+
+
+
+
+
+

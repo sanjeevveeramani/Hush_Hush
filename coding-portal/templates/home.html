@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home | Coding Exam Portal</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; text-align: center; padding: 50px; }
+        h2 { color: #333; }
+        a {
+            display: inline-block;
+            margin: 15px;
+            padding: 12px 25px;
+            text-decoration: none;
+            background: #007BFF;
+            color: white;
+            border-radius: 6px;
+        }
+        a:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <h2>Welcome to the Coding Exam Portal</h2>
+    <p>Choose your role:</p>
+    <a href="{{ url_for('student_login') }}">Student Login</a>
+    <a href="{{ url_for('hr_login') }}">HR Login</a>
+</body>
+</html>
+

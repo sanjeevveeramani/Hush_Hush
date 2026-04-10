@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Behavioral Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <div id="candidate-info" class="step">
+      <h2>Enter your details</h2>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" />
+
+      <button id="start-btn" class="btn primary">Next</button>
+    </div>
+
+  <div id="description-section" class="step hidden">
+     <h2>About the Behavioral Test</h2>
+     <p>
+       This behavioral test is designed to evaluate your decision-making,
+       problem-solving skills, and workplace behavior.  
+       <br><br>
+       ⚡ <strong>Duration:</strong> About 20 minutes  
+       🕒 <strong>Instructions:</strong> Select the option that best represents your response for each scenario.  
+       <br><br>
+       Please answer honestly to help us assess your natural tendencies.
+     </p>
+     <button id="begin-test-btn" class="btn primary">Begin Test</button>
+    </div>
+
+    <div id="questions-section" class="step hidden">
+      <div class="timer-container">
+    ⏳ Time Left: <span id="timer">--:--</span>
+      </div>
+      <div class="progress-bar">
+        <div id="progress"></div>
+      </div>
+
+      <h2 id="question-text">Loading question...</h2>
+      <div id="options-container"></div>
+
+      <div class="nav-buttons">
+        <button id="prev-btn" class="btn secondary">Previous</button>
+        <button id="next-btn" class="btn primary">Next</button>
+      </div>
+    </div>
+
+    <div id="thank-you" class="step hidden">
+      <h2>✅ Thank you for completing the test!</h2>
+      <p>Your responses have been submitted successfully.</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Enter Details</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f6f9; height: 100vh; margin: 0;
+               display: flex; justify-content: center; align-items: center; }
+        .container { background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+                     text-align: center; width: 400px; }
+        h2 { margin-bottom: 20px; color: #333; }
+        input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 6px; }
+        button { background: #28a745; color: white; padding: 12px; border: none; border-radius: 6px; cursor: pointer; width: 100%; }
+        button:hover { background: #218838; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Enter Your Details</h2>
+        <form method="POST">
+            <input type="text" name="student_name" placeholder="Your Name" required>
+            <input type="email" name="student_email" placeholder="Your Email" required>
+            <button type="submit">Start Exam</button>
+        </form>
+    </div>
+</body>
+</html>
+

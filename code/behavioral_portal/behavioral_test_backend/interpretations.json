@@ -1,0 +1,22 @@
+[
+  {
+    "min_score": 0,
+    "max_score": 10,
+    "interpretation_text": "Your results suggest a need for development in key behavioral competencies. We recommend focusing on communication and collaboration skills."
+  },
+  {
+    "min_score": 11,
+    "max_score": 30,
+    "interpretation_text": "Your results show solid foundational skills. You demonstrate potential for growth and can build on your existing strengths."
+  },
+  {
+    "min_score": 31,
+    "max_score": 40,
+    "interpretation_text": "Your profile indicates strong behavioral competencies. You are well-suited for roles that require collaboration and problem-solving."
+  },
+  {
+    "min_score": 41,
+    "max_score": 50,
+    "interpretation_text": "Excellent! Your results demonstrate a high level of proficiency across all behavioral competencies. You are a great fit for this role."
+  }
+]

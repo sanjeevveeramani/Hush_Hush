@@ -1,0 +1,262 @@
+[
+  {
+    "scenario": "You are leading a project, and a key team member is consistently missing deadlines, causing delays. How do you address this?",
+    "status": "active",
+    "options": [
+      {
+        "label": "A",
+        "text": "Call out their behavior in a team meeting to encourage accountability.",
+        "score": 1
+      },
+      {
+        "label": "B",
+        "text": "Speak with the team member privately to understand their challenges and offer support.",
+        "score": 5
+      },
+      {
+        "label": "C",
+        "text": "Ignore it and hope they catch up on their own to avoid conflict.",
+        "score": 0
+      },
+      {
+        "label": "D",
+        "text": "Report the issue to your manager without speaking to the team member first.",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "scenario": "A colleague approaches you with a personal problem that is affecting their work. How do you respond?",
+    "status": "active",
+    "options": [
+      {
+        "label": "A",
+        "text": "Tell them you're too busy with your own work to talk.",
+        "score": 0
+      },
+      {
+        "label": "B",
+        "text": "Listen empathetically and suggest they speak with HR or a manager.",
+        "score": 4
+      },
+      {
+        "label": "C",
+        "text": "Offer to take on some of their tasks to reduce their stress.",
+        "score": 5
+      },
+      {
+        "label": "D",
+        "text": "Give them advice on how to solve their personal problem.",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "scenario": "You receive constructive criticism on a report you spent weeks on. How do you react?",
+    "status": "active",
+    "options": [
+      {
+        "label": "A",
+        "text": "Get defensive and argue why your original approach was correct.",
+        "score": 1
+      },
+      {
+        "label": "B",
+        "text": "Thank them for the feedback and immediately start revising the report.",
+        "score": 4
+      },
+      {
+        "label": "C",
+        "text": "Politely ask clarifying questions to understand their perspective fully.",
+        "score": 5
+      },
+      {
+        "label": "D",
+        "text": "Feel discouraged and lose motivation to work on the project.",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "scenario": "You're assigned a task with a tight deadline that you know you can't meet alone. What do you do?",
+    "status": "active",
+    "options": [
+      {
+        "label": "A",
+        "text": "Work late every night to try and finish, but don't ask for help.",
+        "score": 2
+      },
+      {
+        "label": "B",
+        "text": "Communicate your concerns to your manager and suggest a solution, such as re-prioritizing or getting help from a colleague.",
+        "score": 5
+      },
+      {
+        "label": "C",
+        "text": "Wait until the last minute and then explain that the deadline was unrealistic.",
+        "score": 0
+      },
+      {
+        "label": "D",
+        "text": "Delegate the entire task to a junior team member without supervision.",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "scenario": "A new tool is introduced at work that you believe is inefficient. What is your approach?",
+    "status": "active",
+    "options": [
+      {
+        "label": "A",
+        "text": "Complain about the tool to your colleagues but continue using it as required.",
+        "score": 1
+      },
+      {
+        "label": "B",
+        "text": "Proactively learn the tool to identify its strengths and weaknesses, then provide constructive feedback to management.",
+        "score": 5
+      },
+      {
+        "label": "C",
+        "text": "Avoid using the tool and stick to your old, familiar methods.",
+        "score": 0
+      },
+      {
+        "label": "D",
+        "text": "Write a lengthy email to your boss explaining why the tool is a bad idea.",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "scenario": "You witness a colleague taking credit for a teammate's work. What do you do?",
+    "status": "active",
+    "options": [
+      {
+        "label": "A",
+        "text": "Confront the colleague publicly and call out their actions.",
+        "score": 1
+      },
+      {
+        "label": "B",
+        "text": "Say nothing and assume it will be resolved on its own.",
+        "score": 0
+      },
+      {
+        "label": "C",
+        "text": "Speak privately with the colleague and encourage them to give proper credit.",
+        "score": 4
+      },
+      {
+        "label": "D",
+        "text": "Inform your manager privately, providing clear details of what you observed.",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "scenario": "You are asked to work on a project outside your core responsibilities. How do you respond?",
+    "status": "active",
+    "options": [
+      {
+        "label": "A",
+        "text": "Decline the request, stating it's not in your job description.",
+        "score": 0
+      },
+      {
+        "label": "B",
+        "text": "Politely accept the task and ask clarifying questions to ensure you understand the expectations.",
+        "score": 5
+      },
+      {
+        "label": "C",
+        "text": "Accept the task but complain about the extra workload to your teammates.",
+        "score": 1
+      },
+      {
+        "label": "D",
+        "text": "Take on the task without asking for help, even if you are unsure how to complete it.",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "scenario": "A conflict arises between two of your team members. How do you handle it?",
+    "status": "active",
+    "options": [
+      {
+        "label": "A",
+        "text": "Take a side and support the person you agree with.",
+        "score": 1
+      },
+      {
+        "label": "B",
+        "text": "Schedule a meeting with both parties to mediate and find a resolution.",
+        "score": 5
+      },
+      {
+        "label": "C",
+        "text": "Send an email telling them to resolve it on their own.",
+        "score": 0
+      },
+      {
+        "label": "D",
+        "text": "Tell your manager about the conflict and let them handle it.",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "scenario": "A company policy you disagree with is implemented. How do you react?",
+    "status": "active",
+    "options": [
+      {
+        "label": "A",
+        "text": "Publicly voice your disagreement in all company forums.",
+        "score": 0
+      },
+      {
+        "label": "B",
+        "text": "Privately discuss your concerns with your manager and ask for clarification.",
+        "score": 4
+      },
+      {
+        "label": "C",
+        "text": "Refuse to follow the new policy.",
+        "score": 1
+      },
+      {
+        "label": "D",
+        "text": "Comply with the policy, while actively looking for a new job.",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "scenario": "You are given a task with vague instructions. What do you do?",
+    "status": "active",
+    "options": [
+      {
+        "label": "A",
+        "text": "Start the work based on your best guess and hope it's what they wanted.",
+        "score": 1
+      },
+      {
+        "label": "B",
+        "text": "Ask your manager or colleague for clarification on the requirements before starting.",
+        "score": 5
+      },
+      {
+        "label": "C",
+        "text": "Wait for your manager to follow up with more specific instructions.",
+        "score": 0
+      },
+      {
+        "label": "D",
+        "text": "Refuse the task until you receive clearer instructions.",
+        "score": 2
+      }
+    ]
+  }
+]
