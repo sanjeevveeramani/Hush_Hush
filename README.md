@@ -538,16 +538,6 @@ hush-hush-recruiter/
 │       ├── home.html                  # Landing page
 │       ├── index.html                 # Alternative entry
 │       └── student_details.html       # Student info view
-│
-└── presentation/
-    ├── README.md
-    ├── Hush Hush Recruiter.pptx       # Main presentation deck
-    ├── presentation1/
-    │   └── Hush Hush Recruiter.pptx
-    ├── presentation2/
-    │   └── Arch Design.drawio.pdf     # Architecture design diagram
-    └── presentation3/
-        └── README.md
 ```
 
 ---
